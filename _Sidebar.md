@@ -1,1 +1,0 @@
-[this page](https://github.com/B3ACONsoft/ProjectDocs/wiki/Development-Plan)
