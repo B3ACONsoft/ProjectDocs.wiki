@@ -1,4 +1,3 @@
-<h1>Index:</h1>
 <h2>1. Introduction</h2>
     Our current Software Development Plan (SDP) provides the details of the planned
     development for the Raleigh Parks and Recreation Department (RDPR) "Super Coach"
