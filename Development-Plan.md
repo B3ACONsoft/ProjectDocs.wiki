@@ -10,7 +10,38 @@
     Development Environment
 <h2>2. Resources</h2>
 <h4>2.1 Hardware Resources</h4>
+    -Windows-based development PC
+    -For Testing...
+        -Android-based phone
+        -Windows-based phone
+        -IPhone
+
 <h4>2.2 Software Resources</h4>
+    -Web Development
+        -Eclipse with Web Development plugins
+        -Apache, MySql, PHP stack
+        -FireBUG, FirePHP, XDebug, more web debuggers will coming...
+
+    -Mobile Development
+        -Android Studio
+        -Xamarin Studio
+        -Visual Studio Community
+
+     -Libraries/ SDKs
+         -.NET Framework 4.5
+         - Android SDK 6.0
+         - Mono 4.2
+        
 <h2>3. Organization</h2>
 <h4>3.1 Member Roles</h4>
+    Scott Young: Programmer/DBA
+
+    David Johnson: Programmer/Version Control
+
+    Grace Cotton: Database Administrator
+
+    Li Siang Hoo: Programmer
+
+    Patrick Currin: Programmer    
+
 <h2>4. Schedule</h2>
