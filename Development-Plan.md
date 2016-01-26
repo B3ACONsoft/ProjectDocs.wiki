@@ -1,24 +1,26 @@
-<h2>1. Introduction</h2>
+## 1. Introduction
     Our current Software Development Plan (SDP) provides the details of the planned
     development for the Raleigh Parks and Recreation Department (RDPR) "Super Coach"
     application. The application will allow communications between RPRD administration,
     coaches, parents and students athletes of sport related schedule changes.
-<h4>1.1 Deliverables</h4>
-    [Team Roster](https://github.com/B3ACONsoft/ProjectDocs/wiki/Team-Roster)
-    [Team Bylaws](https://github.com/B3ACONsoft/ProjectDocs/blob/master/B3aconSoft%20Bylaws.doc)
-    Web Site
-    Phase I presentation
-    Software Requirements
-    Phase II presentation
-    Software Design Description
-    System Design Description
-    Programming and Maintenance Manual
-    Phase III Presentation
-    User's Guide
-    Phase IV presentation
-    Quick Start Guide
-    Phase V presentation
-    Phase VI presentation
+### 1.1 Deliverables
+[Team Roster](https://github.com/B3ACONsoft/ProjectDocs/wiki/Team-Roster)<br>
+[Team Bylaws](https://github.com/B3ACONsoft/ProjectDocs/blob/master/B3aconSoft%20Bylaws.doc)<br>
+[Project Abstract](https://github.com/B3ACONsoft/ProjectDocs/wiki/Abstract)<br>
+Web Site<br>
+Software Requirements<br>
+Software Design Description<br>
+System Design Description<br>
+Programming and Maintenance Manual<br>
+Phase I Presentation<br>
+Phase II Presentation<br>
+Phase III Presentation<br>
+Phase IV Presentation<br>
+Phase V Presentation<br>
+Phase VI Presentation<br>
+User's Guide<br>
+Quick Start Guide<br>
+    
 <h2>2. Resources</h2>
 <h4>2.1 Hardware Resources</h4>
     -Windows-based development PC
@@ -44,15 +46,6 @@
          - Mono 4.2
         
 <h2>3. Organization</h2>
-<h4>3.1 Member Roles</h4>
-    Scott Young: Programmer/DBA
-
-    David Johnson: Programmer/Version Control
-
-    Grace Cotton: Database Administrator
-
-    Li Siang Hoo: Programmer
-
-    Patrick Currin: Programmer    
-
+<h4>3.1 Development Model</h4>
+    
 <h2>4. Schedule</h2>
