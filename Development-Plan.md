@@ -4,10 +4,21 @@
     application. The application will allow communications between RPRD administration,
     coaches, parents and students athletes of sport related schedule changes.
 <h4>1.1 Deliverables</h4>
+    Team Roster
+    Team Bylaws
+    Web Site
+    Phase I presentation
     Software Requirements
-    Project Schedule
-    Tools
-    Development Environment
+    Phase II presentation
+    Software Design Description
+    System Design Description
+    Programming and Maintenance Manual
+    Phase III Presentation
+    User's Guide
+    Phase IV presentation
+    Quick Start Guide
+    Phase V presentation
+    Phase VI presentation
 <h2>2. Resources</h2>
 <h4>2.1 Hardware Resources</h4>
     -Windows-based development PC
