@@ -4,8 +4,8 @@
     application. The application will allow communications between RPRD administration,
     coaches, parents and students athletes of sport related schedule changes.
 <h4>1.1 Deliverables</h4>
-    Team Roster
-    Team Bylaws
+    [Team Roster](https://github.com/B3ACONsoft/ProjectDocs/wiki/Team-Roster)
+    [Team Bylaws](https://github.com/B3ACONsoft/ProjectDocs/blob/master/B3aconSoft%20Bylaws.doc)
     Web Site
     Phase I presentation
     Software Requirements
