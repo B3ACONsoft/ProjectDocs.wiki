@@ -49,5 +49,5 @@ Quick Start Guide<br>
 <h4>3.1 Development Model</h4>
     
 <h2>4. Schedule</h2>
-
+4.1 [Preliminary Development Schedule](https://github.com/B3ACONsoft/ProjectDocs/wiki/Preliminary-Schedule)
 
