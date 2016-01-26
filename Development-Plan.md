@@ -46,7 +46,7 @@ Quick Start Guide<br>
          - Mono 4.2
         
 <h2>3. Organization</h2>
-<h4>3.1 Development Model</h4>
+3.1 [Development Model](https://github.com/B3ACONsoft/ProjectDocs/wiki/Development-Model)
     
 <h2>4. Schedule</h2>
 4.1 [Preliminary Development Schedule](https://github.com/B3ACONsoft/ProjectDocs/wiki/Preliminary-Schedule)
